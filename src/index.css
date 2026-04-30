@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Outfit", sans-serif;
+
+  --color-onyx: #0F0F0F;
+  --color-gold: #D4AF37;
+  --color-mocha: #A38068;
+  --color-champagne: #E5E5E5;
+
+  /* Geometric Balance Glass Effects */
+  --color-glass-bg: rgba(255, 255, 255, 0.05);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-onyx text-champagne font-sans antialiased selection:bg-gold selection:text-onyx overflow-x-hidden;
+  }
+}
+
+.liquid-glass {
+  @apply backdrop-blur-xl bg-glass-bg border border-glass-border shadow-2xl;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F7E7CE 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
